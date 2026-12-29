@@ -1,0 +1,10 @@
+name: ara5925
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Garden & Orchard Planner — Rural garden planner by season (ARA 5925, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5925:
+    main: src/main.cr
